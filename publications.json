@@ -72,12 +72,28 @@
    "vignette": "nugget-chanson-dents.jpg"
   },
   {
-   "id": "S2",
-   "fichier": "nugget-ep02.mp4",
+   "id": "N2",
+   "fichier": "nugget-nouvel-an-short.mp4",
    "type": "short",
    "publier_le": "2026-12-28T21:00",
    "fuseau": "Europe/Paris",
    "a_new_york": "Mon 28 Dec 15:00",
+   "titre": "New Year's Countdown for Kids 2027 🥚🎉 10, 9, 8…",
+   "description": "Count down with Nugget and Pepper. What hatches at zero? 🥚 Happy New Year 2027!\n\n#newyear2027 #countdownforkids #dinosaur",
+   "tags": "kids new years countdown, new year countdown 2027, countdown for kids, happy new year for kids, count to ten, dinosaur countdown, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Film & Animation",
+   "langue": "en"
+  },
+  {
+   "id": "S2",
+   "fichier": "nugget-ep02.mp4",
+   "type": "short",
+   "publier_le": "2026-12-29T21:00",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Tue 29 Dec 15:00",
    "titre": "This T-Rex Is the Size of a Kitten 🦖",
    "description": "A baby T-rex may have been the size of a kitten. His roar is huge. His arms are not. Roar back, then whisper it softly.\n\nA funny dinosaur cartoon for kids.\n\n#trex #dinosaur #nuggetno",
    "tags": "t rex, baby t rex, tyrannosaurus rex for kids, dinosaur roar, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
@@ -184,6 +200,24 @@
    "categorie": "Film & Animation",
    "langue": "en",
    "vignette": null
+  },
+  {
+   "id": "B2",
+   "fichier": "nugget-berceuse-1h.mp4",
+   "type": "video",
+   "publier_le": null,
+   "fuseau": "Europe/Paris",
+   "a_new_york": null,
+   "titre": "Dinosaur Lullaby for Babies to Go to Sleep 🦕🌙 1 Hour, Nugget, No!",
+   "description": "Two baby dinosaurs are fast asleep. Now it is your turn. 🦕🌙\n\nNine the cat says good night, then one hour of soft lullaby music plays while the screen slowly gets darker. For babies, toddlers and little kids who love dinosaurs.\n\nOriginal music and animation by Nugget, No!\n\n#dinosaurlullaby #lullaby #babysleep",
+   "tags": "dinosaur lullaby, dinosaur lullaby for babies to go to sleep, dinosaur lullaby 1 hour, 1 hour lullaby, lullaby for babies, baby sleep music, dinosaur bedtime music, sleeping dinosaurs, bedtime music for kids, toddler sleep music, dinosaur music for kids, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Music",
+   "langue": "en",
+   "vignette": "nugget-berceuse-1h.jpg",
+   "attente": "numero de telephone de la chaine a confirmer sur youtube.com/verify (videos de plus de 15 minutes)"
   }
  ]
 }

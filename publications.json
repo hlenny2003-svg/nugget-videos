@@ -200,6 +200,23 @@
    "vignette": null
   },
   {
+   "id": "T1",
+   "fichier": "nugget-minuteur-5min.mp4",
+   "type": "video",
+   "publier_le": "2027-01-05T15:00",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Tue 5 Jan 09:00",
+   "titre": "5 Minute Timer for Kids 🥚🦖 What's in the Dinosaur Egg? Nugget, No!",
+   "description": "Can you finish before the egg hatches? 🥚 A five minute dinosaur timer with music for clean up time, getting dressed, brushing teeth or the classroom.\n\nEvery minute, the egg cracks a little more. Count the last ten seconds out loud and see who comes out. True fact: chickens are dinosaurs! 🐥\n\n#5minutetimer #cleanup #dinosaur",
+   "tags": "5 minute timer for kids, dinosaur timer 5 minutes, 5 minute dinosaur timer, clean up timer 5 minutes, clean up timer for kids, classroom timer, 5 minute timer with music, countdown timer for kids, egg timer, dinosaur egg, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Film & Animation",
+   "langue": "en",
+   "vignette": "nugget-minuteur-5min.jpg"
+  },
+  {
    "id": "S6",
    "fichier": "nugget-ep06.mp4",
    "type": "short",
@@ -217,6 +234,22 @@
    "categorie": "Film & Animation",
    "langue": "en",
    "vignette": null
+  },
+  {
+   "id": "T2",
+   "fichier": "nugget-oeuf-short.mp4",
+   "type": "short",
+   "publier_le": "2027-01-08T21:00",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Fri 8 Jan 15:00",
+   "titre": "What's in the Egg? Count With Me! 🥚🦖",
+   "description": "Ten, nine, eight… something big is looking at you. 👁️ What hatches at zero? True fact: chickens are dinosaurs! 🐥\n\n#dinosaur #countingforkids #nuggetno",
+   "tags": "dinosaur egg hatching, count to ten, counting for kids, surprise egg, chickens are dinosaurs, funny dinosaur, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Film & Animation",
+   "langue": "en"
   },
   {
    "id": "B2",

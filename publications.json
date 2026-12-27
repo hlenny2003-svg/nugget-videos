@@ -15,12 +15,12 @@
   },
   "madeForKids": "toujours vrai",
   "adresse": "https://raw.githubusercontent.com/hlenny2003-svg/nugget-videos/main/<fichier>",
-  "shorts_en_attente": "Du 27/12/2026 au 09/01/2027 : un ou deux Shorts par jour (G1 a G9, N2, E1 a E6). Jours sans Short, a remplir par de nouveaux jeux : 8, 10 janvier et la suite. Fabrication des suivants prevue le 04/01/2027 dans la conversation de fabrication.",
+  "shorts_en_attente": "Du 27/12/2026 au 09/01/2027 : un ou deux Shorts par jour (G1 a G9, N2, E1 a E6). T-Rex court le 8. Jours sans Short, a remplir par de nouveaux jeux : 10 janvier et la suite. Fabrication des suivants prevue le 04/01/2027 dans la conversation de fabrication.",
   "musique_ia": "Quand la musique est l'element principal, declarer l'usage de l'IA a YouTube (isAiGeneratedContent = true) : fiches avec musique_ia.",
   "minutes_creuses": "Ne jamais programmer a l'heure pile : a 18 h 00 le 27/12, Metricool a depasse son quota d'envois par minute vers YouTube et la video n'est pas partie. Choisir une minute entre 07 et 23, et verifier le statut 20 minutes apres.",
   "format_principal": "Depuis le 27/12/2026 : jeux de 13 a 17 secondes dans la maison des oeufs (fiches G). Une seule scene, tout visible a la premiere image, une seule action repetee, un gros chiffre ou un gros mot, et la fin rejoint le debut. Un Short par jour quand le quota le permet, a 21 h 08 (15 h 08 a New York) ; deuxieme creneau a 14 h 08 (8 h 08 a New York).",
-  "episodes_en_pause": "S2 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause.",
-  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 12 prevues (avec la berceuse d'une heure le 9), 8 libres."
+  "episodes_en_pause": "S2 est sorti de pause a la demande de Lenny, en version courte de 25 secondes, le 8 janvier a 21 h 08 (test face aux jeux). S3 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause.",
+  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 14 prevues (avec la berceuse d'une heure le 9 et le T-Rex court le 8), 6 libres."
  },
  "videos": [
   {
@@ -134,13 +134,13 @@
   },
   {
    "id": "S2",
-   "fichier": "nugget-ep02.mp4",
+   "fichier": "nugget-ep02-court.mp4",
    "type": "short",
-   "publier_le": "2027-01-11T21:08",
+   "publier_le": "2027-01-08T21:08",
    "fuseau": "Europe/Paris",
-   "a_new_york": "Mon 11 Jan 15:08",
+   "a_new_york": "Fri 8 Jan 15:08",
    "titre": "This T-Rex Is the Size of a Kitten 🦖",
-   "description": "A baby T-rex may have been the size of a kitten. His roar is huge. His arms are not. Roar back, then whisper it softly.\n\nA funny dinosaur cartoon for kids.\n\n#trex #dinosaur #nuggetno",
+   "description": "A baby T-rex may have been the size of a kitten. His roar is huge. Count to three and roar with him!\n\nA funny dinosaur cartoon for kids.\n\n#trex #dinosaur #nuggetno",
    "tags": "t rex, baby t rex, tyrannosaurus rex for kids, dinosaur roar, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
     "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
@@ -149,8 +149,7 @@
    "privacy": "public",
    "categorie": "Film & Animation",
    "langue": "en",
-   "vignette": null,
-   "en_pause": true
+   "vignette": null
   },
   {
    "id": "S3",

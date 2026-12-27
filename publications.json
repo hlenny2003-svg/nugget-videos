@@ -309,7 +309,7 @@
   },
   {
    "id": "B2",
-   "fichier": "nugget-berceuse-1h.mp4",
+   "fichier": "nugget-berceuse-1h-2.mp4",
    "type": "video",
    "publier_le": "2027-01-09T14:08",
    "fuseau": "Europe/Paris",
@@ -325,7 +325,6 @@
    "categorie": "Music",
    "langue": "en",
    "vignette": "nugget-berceuse-1h.jpg",
-   "attente": "numero de telephone de la chaine a confirmer sur youtube.com/verify (videos de plus de 15 minutes)",
    "musique_ia": true
   },
   {

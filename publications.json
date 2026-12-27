@@ -15,12 +15,12 @@
   },
   "madeForKids": "toujours vrai",
   "adresse": "https://raw.githubusercontent.com/hlenny2003-svg/nugget-videos/main/<fichier>",
-  "shorts_en_attente": "Du 27/12/2026 au 09/01/2027 : un ou deux Shorts par jour (G1 a G8, N2, E1 a E6). Jours sans Short, a remplir par de nouveaux jeux : 6, 8, 10 janvier et la suite.",
+  "shorts_en_attente": "Du 27/12/2026 au 09/01/2027 : un ou deux Shorts par jour (G1 a G9, N2, E1 a E6). Jours sans Short, a remplir par de nouveaux jeux : 8, 10 janvier et la suite. Fabrication des suivants prevue le 04/01/2027 dans la conversation de fabrication.",
   "musique_ia": "Quand la musique est l'element principal, declarer l'usage de l'IA a YouTube (isAiGeneratedContent = true) : fiches avec musique_ia.",
   "minutes_creuses": "Ne jamais programmer a l'heure pile : a 18 h 00 le 27/12, Metricool a depasse son quota d'envois par minute vers YouTube et la video n'est pas partie. Choisir une minute entre 07 et 23, et verifier le statut 20 minutes apres.",
   "format_principal": "Depuis le 27/12/2026 : jeux de 13 a 17 secondes dans la maison des oeufs (fiches G). Une seule scene, tout visible a la premiere image, une seule action repetee, un gros chiffre ou un gros mot, et la fin rejoint le debut. Un Short par jour quand le quota le permet, a 21 h 08 (15 h 08 a New York) ; deuxieme creneau a 14 h 08 (8 h 08 a New York).",
   "episodes_en_pause": "S2 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause.",
-  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 12 prevues (avec la berceuse d'une heure le 9), 8 libres."
+  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 13 prevues (avec la berceuse d'une heure le 9), 7 libres."
  },
  "videos": [
   {
@@ -551,6 +551,23 @@
    "titre": "Freeze Dance with Baby Dinosaurs! 🕺❄️🦖 Dance and FREEZE for Toddlers",
    "description": "Dance, dance, dance... FREEZE! ❄️ Dance with six baby dinosaurs, then stand super still. Can you hold it longer than Pepper? ACHOO!\n\nMore dino games for toddlers on our channel.\n\n#freezedance #dinosaur #nuggetno",
    "tags": "freeze dance, freeze dance for kids, dance and freeze, dinosaur dance, party freeze, brain break for kids, movement song for toddlers, baby dinosaur, dinosaurs for kids, nugget no",
+   "categorie": "Education",
+   "fuseau": "Europe/Paris",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "langue": "en",
+   "musique_ia": true
+  },
+  {
+   "id": "G9",
+   "fichier": "nugget-game-five-in-the-bed.mp4",
+   "type": "short",
+   "publier_le": "2027-01-06T21:08",
+   "a_new_york": "Wed 6 Jan 15:08",
+   "titre": "Five in the Bed 🛏️🦖 Roll Over! Counting Down with Baby Dinosaurs",
+   "description": "Five in the bed, and the little one said: ROLL OVER! 🛏️ One tiny chick wants the whole bed. Count the baby dinos as they tumble out, one by one. Good night... or not!\n\nMore dino games for toddlers on our channel.\n\n#fiveinthebed #countingfortoddlers #nuggetno",
+   "tags": "five in the bed, roll over, ten in the bed, counting for toddlers, count down from 5, nursery rhyme for toddlers, bedtime for kids, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
    "playlists": [],

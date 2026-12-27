@@ -20,7 +20,7 @@
   "minutes_creuses": "Ne jamais programmer a l'heure pile : a 18 h 00 le 27/12, Metricool a depasse son quota d'envois par minute vers YouTube et la video n'est pas partie. Choisir une minute entre 07 et 23, et verifier le statut 20 minutes apres.",
   "format_principal": "Depuis le 27/12/2026 : jeux de 13 a 17 secondes dans la maison des oeufs (fiches G). Une seule scene, tout visible a la premiere image, une seule action repetee, un gros chiffre ou un gros mot, et la fin rejoint le debut. Un Short par jour quand le quota le permet, a 21 h 08 (15 h 08 a New York) ; deuxieme creneau a 14 h 08 (8 h 08 a New York).",
   "episodes_en_pause": "S2 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause.",
-  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 13 prevues (avec la berceuse d'une heure le 9), 7 libres."
+  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 12 prevues (avec la berceuse d'une heure le 9), 8 libres."
  },
  "videos": [
   {
@@ -438,7 +438,8 @@
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
-   "musique_ia": true
+   "musique_ia": true,
+   "publiee": "https://www.youtube.com/shorts/qC3u_2BBHeM"
   },
   {
    "id": "G2",

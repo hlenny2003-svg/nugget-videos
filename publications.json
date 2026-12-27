@@ -20,7 +20,18 @@
   "minutes_creuses": "Ne jamais programmer a l'heure pile : a 18 h 00 le 27/12, Metricool a depasse son quota d'envois par minute vers YouTube et la video n'est pas partie. Choisir une minute entre 07 et 23, et verifier le statut 20 minutes apres.",
   "format_principal": "Depuis le 27/12/2026 : jeux de 13 a 17 secondes dans la maison des oeufs (fiches G). Une seule scene, tout visible a la premiere image, une seule action repetee, un gros chiffre ou un gros mot, et la fin rejoint le debut. Un Short par jour quand le quota le permet, a 21 h 08 (15 h 08 a New York) ; deuxieme creneau a 14 h 08 (8 h 08 a New York).",
   "episodes_en_pause": "S2 est sorti de pause a la demande de Lenny, en version courte de 25 secondes, le 8 janvier a 21 h 08 (test face aux jeux). S3 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause.",
-  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 14 prevues (avec la berceuse d'une heure le 9 et le T-Rex court le 8), 6 libres."
+  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 14 prevues (avec la berceuse d'une heure le 9 et le T-Rex court le 8), 6 libres.",
+  "playlists": {
+   "a_faire_apres_chaque_publication": "Metricool ne sait pas ranger une video dans une playlist : le faire dans YouTube Studio (fiche de la video, Playlists).",
+   "existantes": {
+    "nombres": "PLLEaOp0RoEPk",
+    "berceuses": "PLUQgudiD2pDE",
+    "episodes": "PLUUWxd74VqAg"
+   },
+   "a_creer": "couleurs, des que K1 est en ligne (28/12 a 14 h 09)"
+  },
+  "titres": "Depuis le 27/12/2026 : la recherche reelle (vidIQ) d abord ou juste apres l accroche. Expressions : numbers for kids, learn colors for kids / for toddlers, colors for kids, shapes for kids, freeze dance for kids, dinosaur cartoon for kids, new year countdown. Jamais une promesse que la video ne tient pas.",
+  "langue_video": "Regler Langue de la video = Anglais (Etats-Unis) dans YouTube Studio. Valeur par defaut reglee le 27/12/2026 ; verifier sur K1 que Metricool la reprend."
  },
  "videos": [
   {
@@ -30,11 +41,11 @@
    "publier_le": "2026-12-25T12:33",
    "fuseau": "Europe/Paris",
    "a_new_york": "Fri 25 Dec 06:33",
-   "titre": "He Cracked an Egg. A Baby Dinosaur Came Out 🥚🦖",
+   "titre": "He Cracked an Egg. A Baby Dinosaur Came Out! 🥚🦖 Dinosaur Cartoon for Kids",
    "description": "Kevin wanted an omelet. He got a baby Triceratops who calls him Mama. Eleven eggs to go! Say it with Kevin: Nugget, NO!\n\nA funny dinosaur cartoon for kids.\n\n#dinosaur #cartoon #nuggetno",
    "tags": "dinosaur egg, hatching egg, baby triceratops, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -53,7 +64,9 @@
    "titre": "15 Minute Dinosaur Lullaby for Babies 🦕🌙 Bedtime Music, Nugget, No!",
    "description": "Two baby dinosaurs are fast asleep. Now it is your turn. 🦕🌙\n\nNine the cat says good night, then soft lullaby music plays while the screen slowly gets darker. A calm dinosaur bedtime for babies, toddlers and little kids.\n\nOriginal music and animation by Nugget, No!\n\n#dinosaurlullaby #lullaby #bedtime",
    "tags": "dinosaur lullaby, dinosaur lullaby for babies to go to sleep, 15 minute lullaby, lullaby for babies, baby sleep music, dinosaur bedtime music, sleeping dinosaurs, bedtime music for kids, toddler sleep music, dinosaur music for kids, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
-   "playlists": [],
+   "playlists": [
+    "Lullabies for Babies 🌙🦕 Dinosaur Bedtime Music"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Music",
@@ -87,10 +100,12 @@
    "publier_le": "2026-12-27T18:16",
    "fuseau": "Europe/Paris",
    "a_new_york": "Sun 27 Dec 12:16",
-   "titre": "Kids New Year's Countdown 2027 🥚🎉 5 Minutes, Dinosaur Party, Nugget, No!",
+   "titre": "New Year Countdown 2027 for Kids 🥚🎉 5 Minutes, Dinosaur Party, Nugget, No!",
    "description": "Five minutes to the New Year! 🎉 Something is in this egg, and it hatches at zero. 🥚 Count down from ten with Nugget and Pepper, then shout Happy New Year!\n\nPress play whenever you like: Noon Year's Eve, just before bedtime or at midnight.\n\n0:00 Something is in this egg\n4:54 Count from ten\n5:04 Happy New Year!\n\n#newyear2027 #countdownforkids #dinosaur",
    "tags": "kids new years countdown, kids new year's eve countdown, nye countdown for kids, noon year's eve countdown, new year countdown 2027, happy new year 2027 for kids, 5 minute countdown, countdown for kids, new year party for kids, dinosaur countdown, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Film & Animation",
@@ -108,7 +123,9 @@
    "titre": "New Year Countdown 2027 for Kids 🥚🎉 10, 9, 8…",
    "description": "Count down with Nugget and Pepper. What hatches at zero? 🥚 Happy New Year 2027!\n\n#newyear2027 #countdownforkids #dinosaur",
    "tags": "kids new years countdown, new year countdown 2027, countdown for kids, happy new year for kids, count to ten, dinosaur countdown, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Film & Animation",
@@ -124,7 +141,9 @@
    "titre": "Lullaby for Babies 🌙🦕 Sleepy Little Dinosaur, Bedtime Song, Nugget, No!",
    "description": "Sleepy little dinosaur, hush your tiny, tiny roar. 🦕🌙 Nugget the baby Triceratops and Pepper the baby T. rex are fast asleep on the clouds, and Nine the cat is sleeping in the moon. Now it is your turn.\n\nA gentle bedtime lullaby song with lyrics, for babies, toddlers and little kids.\n\n♪ Lyrics\nSleepy little dinosaur, hush your tiny, tiny roar.\nSleepy little dinosaur, dream till morning's at the door.\n\nThe moon is up, the day is done, the stars are waking, one by one.\nYour little horns, your cozy bed, a gentle kiss upon your head.\n\nThe clock goes slow, the lamp goes low, and up into the clouds we go.\nWe'll float along from star to star, and say good night to where we are.\n\nThe cat is curled up by your side, the night is soft, the sky is wide.\nAnd someone warm is holding you, and he is fast asleep now, too.\n\nOriginal song and animation by Nugget, No!\nBacking vocal: CHiAKi (DiffSinger)\n\n#lullaby #dinosaur #bedtimesong",
    "tags": "sleepy little dinosaur, dinosaur lullaby, sleepy dinosaur, lullaby for kids, bedtime song for kids, lullaby song with lyrics, dinosaur song for kids, goodnight song for toddlers, baby sleep song, lullaby for babies to go to sleep, triceratops, dinosaur cartoon, nugget no",
-   "playlists": [],
+   "playlists": [
+    "Lullabies for Babies 🌙🦕 Dinosaur Bedtime Music"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Music",
@@ -143,7 +162,7 @@
    "description": "A baby T-rex may have been the size of a kitten. His roar is huge. Count to three and roar with him!\n\nA funny dinosaur cartoon for kids.\n\n#trex #dinosaur #nuggetno",
    "tags": "t rex, baby t rex, tyrannosaurus rex for kids, dinosaur roar, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -162,7 +181,7 @@
    "description": "A Triceratops could grow up to 800 teeth. Kevin has one toothbrush and one night. Shout his name to wake him up!\n\nA funny dinosaur cartoon for kids.\n\n#triceratops #toothbrushing #nuggetno",
    "tags": "brush your teeth, brushing teeth cartoon, dinosaur teeth, tooth brushing for kids, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -182,7 +201,7 @@
    "description": "It has one eye. It eats everything. And it is coming for Nugget’s nugget. He needs help, so shout it with him: NO!\n\nA funny dinosaur cartoon for kids.\n\n#monster #dinosaur #nuggetno",
    "tags": "monster in the closet, scared of the vacuum, vacuum cleaner for kids, monster cartoon, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -198,11 +217,11 @@
    "publier_le": "2027-01-02T14:08",
    "fuseau": "Europe/Paris",
    "a_new_york": "Sat 2 Jan 08:08",
-   "titre": "Two Eggs, One Kevin 🥚 Dinosaur Cartoon for Kids, Nugget, No!",
-   "description": "Kevin wanted an omelet. He got two baby dinosaurs. 🥚🦖 This funny dinosaur cartoon for kids lasts 6 minutes, with a 2-minute toothbrushing song to brush along with.\n\nNugget is a baby Triceratops who calls Kevin Mama. Pepper is a baby T. rex the size of a kitten. Nine the cat has three house rules. Good luck, Nine.\n\n0:00 Kevin wants an omelet\n0:57 A bed for Nugget\n1:20 Pepper hatches\n2:12 Nine's house rules\n2:42 Who brushes 800 teeth?\n3:32 2-minute toothbrushing song\n5:47 See you Saturday\n\nNew Shorts every week. Longer cartoons and songs on weekend mornings.\n\n#dinosaur #cartoonforkids #nuggetno",
-   "tags": "full episode, dinosaur cartoon full episode, saturday morning cartoon, brush your teeth song, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
+   "titre": "Dinosaur Cartoon for Kids 🥚🦖 Two Eggs, One Kevin, Nugget, No!",
+   "description": "A funny dinosaur cartoon for kids, 6 minutes long. 🥚🦖 Kevin wanted an omelet. He got two baby dinosaurs, and a 2-minute toothbrushing song to brush along with.\n\nNugget is a baby Triceratops who calls Kevin Mama. Pepper is a baby T. rex the size of a kitten. Nine the cat has three house rules. Good luck, Nine.\n\n0:00 Kevin wants an omelet\n0:57 A bed for Nugget\n1:20 Pepper hatches\n2:12 Nine's house rules\n2:42 Who brushes 800 teeth?\n3:32 2-minute toothbrushing song\n5:47 See you Saturday\n\nNew Shorts every week. Longer cartoons and songs on weekend mornings.\n\n#dinosaur #cartoonforkids #nuggetno",
+   "tags": "dinosaur cartoon for kids, dinosaur cartoon full episode, full episode, saturday morning cartoon, dinosaur stories for kids, dinosaurs for kids, cartoon for kids, funny dinosaur, baby dinosaur, triceratops, baby t rex, kids animation, preschool cartoon, brush your teeth song, nugget no",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -221,7 +240,7 @@
    "description": "The sign says NO PETS, and Mrs. Crumb is at the door. Nugget becomes a lamp. Does it clap? Clap with her!\n\nA funny dinosaur cartoon for kids.\n\n#dinosaur #cartoon #nuggetno",
    "tags": "hide and seek, hiding a dinosaur, clap lamp, funny grandma cartoon, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -240,7 +259,9 @@
    "titre": "5 Minute Timer for Kids 🥚🦖 What's in the Dinosaur Egg? Nugget, No!",
    "description": "Can you finish before the egg hatches? 🥚 A five minute dinosaur timer with music for clean up time, getting dressed, brushing teeth or the classroom.\n\nEvery minute, the egg cracks a little more. Count the last ten seconds out loud and see who comes out. True fact: chickens are dinosaurs! 🐥\n\n#5minutetimer #cleanup #dinosaur",
    "tags": "5 minute timer for kids, dinosaur timer 5 minutes, 5 minute dinosaur timer, clean up timer 5 minutes, clean up timer for kids, classroom timer, 5 minute timer with music, countdown timer for kids, egg timer, dinosaur egg, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Film & Animation",
@@ -258,7 +279,7 @@
    "description": "When you see the flash, start counting. Five seconds means the thunder is about one mile away. One, two, three…\n\nA funny dinosaur cartoon for kids.\n\n#thunderstorm #learntocount #nuggetno",
    "tags": "scared of thunder, thunderstorm for kids, counting to ten, learn to count, storm cartoon, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
    "playlists": [
-    "Nugget, No! Season 1 🥚 Dinosaur Cartoon for Kids"
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1"
    ],
    "madeForKids": true,
    "privacy": "public",
@@ -274,10 +295,12 @@
    "publier_le": "2027-01-22T21:08",
    "fuseau": "Europe/Paris",
    "a_new_york": "Fri 22 Jan 15:08",
-   "titre": "What's in the Egg? Count With Me! 🥚🦖",
+   "titre": "What's in the Dino Egg? 🥚🦖 Count Down from 10, Numbers for Kids",
    "description": "Ten, nine, eight… something big is looking at you. 👁️ What hatches at zero? True fact: chickens are dinosaurs! 🐥\n\n#dinosaur #countingforkids #nuggetno",
-   "tags": "dinosaur egg hatching, count to ten, counting for kids, surprise egg, chickens are dinosaurs, funny dinosaur, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
-   "playlists": [],
+   "tags": "numbers for kids, count down from 10, counting for kids, learn to count, dinosaur eggs, dinosaur egg hatching, surprise egg, chickens are dinosaurs, baby dinosaur, dinosaurs for kids, nugget no",
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Film & Animation",
@@ -293,7 +316,9 @@
    "titre": "Dinosaur Lullaby for Babies to Go to Sleep 🦕🌙 1 Hour, Nugget, No!",
    "description": "Two baby dinosaurs are fast asleep. Now it is your turn. 🦕🌙\n\nNine the cat says good night, then one hour of soft lullaby music plays while the screen slowly gets darker. For babies, toddlers and little kids who love dinosaurs.\n\nOriginal music and animation by Nugget, No!\n\n#dinosaurlullaby #lullaby #babysleep",
    "tags": "dinosaur lullaby, dinosaur lullaby for babies to go to sleep, dinosaur lullaby 1 hour, 1 hour lullaby, lullaby for babies, baby sleep music, dinosaur bedtime music, sleeping dinosaurs, bedtime music for kids, toddler sleep music, dinosaur music for kids, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
-   "playlists": [],
+   "playlists": [
+    "Lullabies for Babies 🌙🦕 Dinosaur Bedtime Music"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Music",
@@ -308,13 +333,15 @@
    "type": "video",
    "publier_le": "2026-12-28T14:09",
    "a_new_york": "Mon 28 Dec 08:09",
-   "titre": "Learn Colors with Dinosaur Eggs 🥚🌈 Rainbow Color Song for Toddlers, Nugget, No!",
-   "description": "Knock, knock, knock! Who is hiding in the eggs? 🥚🌈 Six baby friends hatch one by one, and each new friend paints one stripe of the rainbow: red, orange, yellow, green, blue and purple.\n\nA calm color song for babies, toddlers and preschoolers. One egg, one color, one friend at a time, on a soft dark background. Then play \"Find the color\" with us!\n\n0:00 Hello! The red egg\n0:37 The orange egg\n1:06 The yellow egg\n1:36 The green egg\n2:05 The blue egg\n2:34 The purple egg\n3:04 Rainbow dance\n3:30 Find the color! Game\n4:24 Bye-bye, and one more egg\n\nOriginal song and animation by Nugget, No! New videos every week.\n\n#learncolors #dinosaureggs #colorsong",
-   "tags": "learn colors, learn colors for toddlers, color song, color song for kids, dinosaur eggs, surprise eggs, dinosaur egg hatching, rainbow song for kids, colors for toddlers, toddler learning video, calm video for toddlers, baby sensory video, preschool learning, dinosaurs for kids, baby dinosaur, nugget no",
+   "titre": "Learn Colors for Toddlers 🥚🌈 Dinosaur Eggs Rainbow Song, Nugget, No!",
+   "description": "Learn colors with six dinosaur eggs! 🥚🌈 Knock, knock, knock, who is hiding inside? Six baby friends hatch one by one, and each new friend paints one stripe of the rainbow: red, orange, yellow, green, blue and purple.\n\nA calm color song for babies, toddlers and preschoolers. One egg, one color, one friend at a time, on a soft dark background. Then play \"Find the color\" with us!\n\n0:00 Hello! The red egg\n0:37 The orange egg\n1:06 The yellow egg\n1:36 The green egg\n2:05 The blue egg\n2:34 The purple egg\n3:04 Rainbow dance\n3:30 Find the color! Game\n4:24 Bye-bye, and one more egg\n\nOriginal song and animation by Nugget, No! New videos every week.\n\n#learncolors #dinosaureggs #colorsong",
+   "tags": "learn colors for toddlers, learn colors for kids, learn colors, colors for kids, colors song, color song for kids, dinosaur eggs, surprise eggs, dinosaur egg hatching, rainbow song for kids, toddler learning video, calm video for toddlers, baby sensory video, preschool learning, dinosaurs for kids, baby dinosaur, nugget no",
    "categorie": "Education",
    "vignette": "nugget-learn-colors-dinosaur-eggs.jpg",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -326,12 +353,14 @@
    "type": "short",
    "publier_le": "2026-12-31T21:08",
    "a_new_york": "Thu 31 Dec 15:08",
-   "titre": "Knock, Knock! Who's Inside the Red Egg? 🥚❤️",
-   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Pepper the baby T. rex, and the rainbow gets its red stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors with Dinosaur Eggs.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, red egg, red for kids, color song for kids, dinosaur egg hatching, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "titre": "Red Dinosaur Egg 🥚❤️ Who's Inside? Learn Colors for Kids",
+   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Pepper the baby T. rex, and the rainbow gets its red stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors for Toddlers.\n\n#learncolors #dinosaur #nuggetno",
+   "tags": "learn colors for kids, learn colors, colors for kids, red egg, red for kids, dinosaur eggs, surprise eggs, baby t rex, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -343,12 +372,14 @@
    "type": "short",
    "publier_le": "2027-01-01T21:08",
    "a_new_york": "Fri 1 Jan 15:08",
-   "titre": "Knock, Knock! Who's Inside the Orange Egg? 🥚🧡",
-   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Nugget the baby Triceratops, and the rainbow gets its orange stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors with Dinosaur Eggs.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, orange egg, orange for kids, color song for kids, dinosaur egg hatching, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "titre": "Orange Egg Surprise 🥚🧡 Colors for Toddlers with a Baby Triceratops",
+   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Nugget the baby Triceratops, and the rainbow gets its orange stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors for Toddlers.\n\n#learncolors #dinosaur #nuggetno",
+   "tags": "colors for toddlers, learn colors, colors for kids, orange egg, orange for kids, dinosaur eggs, surprise eggs, baby triceratops, triceratops, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -360,12 +391,14 @@
    "type": "short",
    "publier_le": "2027-01-03T21:08",
    "a_new_york": "Sun 3 Jan 15:08",
-   "titre": "Knock, Knock! Who's Inside the Yellow Egg? 🥚💛",
-   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes a fluffy yellow chick, and the rainbow gets its yellow stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors with Dinosaur Eggs.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, yellow egg, yellow for kids, color song for kids, dinosaur egg hatching, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "titre": "A Dinosaur in the Yellow Egg? 🥚💛 Learn Colors for Kids",
+   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes a fluffy yellow chick, and the rainbow gets its yellow stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors for Toddlers.\n\n#learncolors #dinosaur #nuggetno",
+   "tags": "learn colors for kids, learn colors, colors for kids, yellow egg, yellow for kids, dinosaur eggs, surprise eggs, baby chick, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -377,12 +410,14 @@
    "type": "short",
    "publier_le": "2027-01-05T21:08",
    "a_new_york": "Tue 5 Jan 15:08",
-   "titre": "Knock, Knock! Who's Inside the Green Egg? 🥚💚",
-   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Pickle the baby dinosaur, and the rainbow gets its green stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors with Dinosaur Eggs.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, green egg, green for kids, color song for kids, dinosaur egg hatching, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "titre": "Who Lives in the Green Egg? 🥚💚 Color Song with Baby Dinosaurs",
+   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Pickle the baby dinosaur, and the rainbow gets its green stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors for Toddlers.\n\n#learncolors #dinosaur #nuggetno",
+   "tags": "color song for kids, colors song, learn colors, colors for kids, green egg, green for kids, dinosaur eggs, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -394,12 +429,14 @@
    "type": "short",
    "publier_le": "2027-01-07T21:08",
    "a_new_york": "Thu 7 Jan 15:08",
-   "titre": "Knock, Knock! Who's Inside the Blue Egg? 🥚💙",
-   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Slushie the baby dinosaur, and the rainbow gets its blue stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors with Dinosaur Eggs.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, blue egg, blue for kids, color song for kids, dinosaur egg hatching, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "titre": "Knock, Knock, Blue Egg! 🥚💙 Learn Colors for Toddlers",
+   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Slushie the baby dinosaur, and the rainbow gets its blue stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors for Toddlers.\n\n#learncolors #dinosaur #nuggetno",
+   "tags": "learn colors for toddlers, learn colors, colors for toddlers, blue egg, blue for kids, dinosaur eggs, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -411,12 +448,14 @@
    "type": "short",
    "publier_le": "2027-01-09T21:08",
    "a_new_york": "Sat 9 Jan 15:08",
-   "titre": "Knock, Knock! Who's Inside the Purple Egg? 🥚💜",
-   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Taco the baby dinosaur, and the rainbow gets its purple stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors with Dinosaur Eggs.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, purple egg, purple for kids, color song for kids, dinosaur egg hatching, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "titre": "Purple Dinosaur Egg 🥚💜 The Rainbow Is Ready! Colors for Kids",
+   "description": "Knock, knock, knock! Who can it be? 🥚 Out comes Taco the baby dinosaur, and the rainbow gets its purple stripe.\n\nWatch the whole rainbow song on our channel: Learn Colors for Toddlers.\n\n#learncolors #dinosaur #nuggetno",
+   "tags": "colors for kids, learn colors, rainbow for kids, purple egg, purple for kids, dinosaur eggs, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -428,12 +467,14 @@
    "type": "short",
    "publier_le": "2026-12-27T21:12",
    "a_new_york": "Sun 27 Dec 15:12",
-   "titre": "5 Dino Eggs Go CRACK! 🥚🦖 Count Down from 5 for Toddlers",
+   "titre": "5 Dino Eggs Go CRACK! 🥚🦖 Numbers for Kids: Count Down from 5",
    "description": "5, 4, 3, 2, 1... CRACK! 🥚 Five dino eggs, five baby friends. Count down out loud with Nugget, then watch out for the last one: ROAR!\n\nMore dino games for toddlers on our channel.\n\n#countingfortoddlers #dinosaur #nuggetno",
    "tags": "counting for toddlers, count down from 5, countdown for kids, dinosaur eggs, dinosaur egg hatching, baby dinosaur, learn numbers, toddler learning video, dinosaurs for kids, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -446,9 +487,9 @@
    "type": "short",
    "publier_le": "2026-12-30T14:08",
    "a_new_york": "Wed 30 Dec 08:08",
-   "titre": "Where's Nugget? 👀🥚 Follow the Dino Egg! Guessing Game for Toddlers",
+   "titre": "Where's the Baby Dinosaur? 👀🥚 Guessing Game for Kids",
    "description": "Nugget is hiding in an egg. 👀 Watch it move... watch it move... now, where is he? Point to the egg before it opens!\n\nMore dino games for toddlers on our channel.\n\n#hideandseek #dinosaur #nuggetno",
-   "tags": "guessing game for toddlers, hide and seek for kids, peekaboo, find the dinosaur, dinosaur egg, baby dinosaur, memory game for kids, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "guessing game for kids, guessing game for toddlers, hide and seek for kids, peekaboo, find the dinosaur, dinosaur egg, baby dinosaur, memory game for kids, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
    "playlists": [],
@@ -463,12 +504,14 @@
    "type": "short",
    "publier_le": "2026-12-31T14:08",
    "a_new_york": "Thu 31 Dec 08:08",
-   "titre": "Countdown from 10 to 1... BLAST OFF! 🚀🦖 Counting for Toddlers with Baby Dinosaurs",
+   "titre": "Countdown 10 to 1 🚀🦖 BLAST OFF! Numbers for Kids with Baby Dinosaurs",
    "description": "10, 9, 8, 7... get in your eggs, dinos! 🚀 Count down from ten to one with Nugget and friends, and the egg house blasts off to the stars.\n\nMore dino games for toddlers on our channel.\n\n#countdown #countingfortoddlers #nuggetno",
-   "tags": "countdown for kids, countdown 10 to 1, blast off, rocket for kids, counting for toddlers, count to 10, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "countdown 10 to 1, numbers for kids, countdown for kids, blast off, rocket for kids, counting for toddlers, learn numbers, learn to count, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -480,12 +523,14 @@
    "type": "short",
    "publier_le": "2026-12-29T21:08",
    "a_new_york": "Tue 29 Dec 15:08",
-   "titre": "Learn Colors with Rainbow Dino Eggs 🌈🥚 CRACK! Colors for Toddlers",
+   "titre": "Learn Colors for Kids 🌈🥚 Rainbow Dino Eggs Go CRACK!",
    "description": "Red, orange, yellow, green, blue, purple... CRACK! 🌈 Six dino eggs paint a whole rainbow. Say each color out loud before the egg opens!\n\nMore dino games for toddlers on our channel.\n\n#learncolors #dinosaur #nuggetno",
-   "tags": "learn colors, colors for toddlers, rainbow eggs, dinosaur eggs, color song for kids, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "learn colors for kids, learn colors, colors for kids, colors for toddlers, rainbow eggs, dinosaur eggs, surprise eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -497,12 +542,14 @@
    "type": "short",
    "publier_le": "2027-01-02T21:08",
    "a_new_york": "Sat 2 Jan 15:08",
-   "titre": "What's in the Egg? ⭐❤️ Learn Shapes with Baby Dinosaurs for Toddlers",
+   "titre": "Shapes for Kids ⭐❤️ What's in the Egg? Learn Shapes with Baby Dinosaurs",
    "description": "Circle, square, triangle, star, heart... and one more egg! 🥚 Name each shape out loud as it pops out. Who is in the last one?\n\nMore dino games for toddlers on our channel.\n\n#learnshapes #dinosaur #nuggetno",
-   "tags": "learn shapes, shapes for toddlers, shape song for kids, circle square triangle, surprise eggs, dinosaur eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "shapes for kids, learn shapes, shapes for toddlers, learning shapes, circle square triangle, surprise eggs, dinosaur eggs, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -514,12 +561,14 @@
    "type": "short",
    "publier_le": "2026-12-28T17:12",
    "a_new_york": "Mon 28 Dec 11:12",
-   "titre": "5 Yummy Cookies 🍪🦖 Count Down from 5 with a Hungry Baby T-Rex!",
+   "titre": "5 Yummy Cookies 🍪🦖 Numbers for Kids: Count Down from 5 with Baby T-Rex!",
    "description": "Five yummy cookies on a stump, one hungry baby T. rex. CHOMP! 🍪 Count down with Pepper from five to zero, then watch what falls from the sky.\n\nMore dino games for toddlers on our channel.\n\n#countingfortoddlers #trex #nuggetno",
-   "tags": "five cookies, counting for toddlers, count down from 5, countdown for kids, baby t rex, hungry dinosaur, learn numbers, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "numbers for kids, five cookies, counting for toddlers, count down from 5, learn numbers, learn to count, baby t rex, hungry dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -531,12 +580,14 @@
    "type": "short",
    "publier_le": "2026-12-28T21:07",
    "a_new_york": "Mon 28 Dec 15:07",
-   "titre": "Lights Out, Baby Dinos! 🌙🦖 Count Down from 6... They're NOT Sleepy!",
+   "titre": "Lights Out, Baby Dinos! 🌙🦖 They're NOT Sleepy! Numbers for Kids",
    "description": "6, 5, 4, 3, 2, 1... lights out! 🌙 Count down with Nugget while the baby dinos go to sleep one by one. Shh... wait, who is still awake? PEEKABOO!\n\nMore dino games for toddlers on our channel.\n\n#countingfortoddlers #bedtime #nuggetno",
-   "tags": "count down for toddlers, bedtime for kids, lights out, peekaboo, counting for toddlers, learn numbers, baby dinosaur, sleepy dinosaurs, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "numbers for kids, count down for toddlers, counting for toddlers, learn numbers, learn to count, bedtime for kids, lights out, peekaboo, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -548,9 +599,9 @@
    "type": "short",
    "publier_le": "2027-01-04T21:08",
    "a_new_york": "Mon 4 Jan 15:08",
-   "titre": "Freeze Dance with Baby Dinosaurs! 🕺❄️🦖 Dance and FREEZE for Toddlers",
+   "titre": "Freeze Dance for Kids ❄️🦖 Dance and FREEZE with Baby Dinosaurs!",
    "description": "Dance, dance, dance... FREEZE! ❄️ Dance with six baby dinosaurs, then stand super still. Can you hold it longer than Pepper? ACHOO!\n\nMore dino games for toddlers on our channel.\n\n#freezedance #dinosaur #nuggetno",
-   "tags": "freeze dance, freeze dance for kids, dance and freeze, dinosaur dance, party freeze, brain break for kids, movement song for toddlers, baby dinosaur, dinosaurs for kids, nugget no",
+   "tags": "freeze dance for kids, freeze dance, dance and freeze, dinosaur dance, party freeze, brain break for kids, movement song for toddlers, baby dinosaur, dinosaurs for kids, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
    "playlists": [],
@@ -565,12 +616,14 @@
    "type": "short",
    "publier_le": "2027-01-06T21:08",
    "a_new_york": "Wed 6 Jan 15:08",
-   "titre": "Five in the Bed 🛏️🦖 Roll Over! Counting Down with Baby Dinosaurs",
+   "titre": "Five in the Bed 🛏️🦖 Roll Over! Number Song for Kids with Baby Dinosaurs",
    "description": "Five in the bed, and the little one said: ROLL OVER! 🛏️ One tiny chick wants the whole bed. Count the baby dinos as they tumble out, one by one. Good night... or not!\n\nMore dino games for toddlers on our channel.\n\n#fiveinthebed #countingfortoddlers #nuggetno",
-   "tags": "five in the bed, roll over, ten in the bed, counting for toddlers, count down from 5, nursery rhyme for toddlers, bedtime for kids, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "tags": "five in the bed, ten in the bed, roll over, number song, numbers for kids, counting for toddlers, count down from 5, nursery rhyme for toddlers, bedtime for kids, baby dinosaur, dinosaurs for kids, nugget no",
    "categorie": "Education",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Numbers for Kids 🔢🦖 Counting Games with Baby Dinosaurs"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
@@ -582,13 +635,15 @@
    "type": "video",
    "publier_le": "2027-01-10T14:09",
    "a_new_york": "Sun 10 Jan 08:09",
-   "titre": "Learn Colors with Dinosaur Eggs 🌈 + Funny Dinosaur Cartoon for Kids | 10 Minutes, Nugget, No!",
-   "description": "Six dinosaur eggs, six colors, one big rainbow! 🌈🥚 Sing along, find the colors, then meet Kevin, who only wanted an omelet. Ten minutes of songs and funny dinosaurs for toddlers and preschoolers.\n\n0:00 Learn colors with dinosaur eggs\n3:30 Find the color! Game\n4:37 Cartoon: Kevin wants an omelet\n5:57 Pepper the baby T. rex hatches\n6:49 Nine's house rules\n8:09 2-minute toothbrushing song\n\nOriginal songs and animation by Nugget, No! New videos every week.\n\n#learncolors #dinosaur #cartoonforkids",
-   "tags": "learn colors, learn colors for toddlers, colors for kids, color song for kids, dinosaur eggs, surprise eggs, dinosaur cartoon, cartoon for kids, dinosaurs for kids, toothbrush song, toddler learning video, preschool learning, baby dinosaur, nugget no",
+   "titre": "Learn Colors for Kids 🌈🥚 Dinosaur Eggs + Funny Dinosaur Cartoon | 10 Minutes, Nugget, No!",
+   "description": "Learn colors for kids: six dinosaur eggs, six colors, one big rainbow! 🌈🥚 Sing along, find the colors, then meet Kevin, who only wanted an omelet. Ten minutes of songs and funny dinosaurs for toddlers and preschoolers.\n\n0:00 Learn colors with dinosaur eggs\n3:30 Find the color! Game\n4:37 Cartoon: Kevin wants an omelet\n5:57 Pepper the baby T. rex hatches\n6:49 Nine's house rules\n8:09 2-minute toothbrushing song\n\nOriginal songs and animation by Nugget, No! New videos every week.\n\n#learncolors #dinosaur #cartoonforkids",
+   "tags": "learn colors for kids, learn colors, learn colors for toddlers, colors for kids, color song for kids, dinosaur eggs, surprise eggs, dinosaur cartoon for kids, cartoon for kids, dinosaurs for kids, toothbrush song, toddler learning video, preschool learning, baby dinosaur, nugget no",
    "categorie": "Education",
    "vignette": "nugget-learn-colors-10min.jpg",
    "fuseau": "Europe/Paris",
-   "playlists": [],
+   "playlists": [
+    "Learn Colors for Kids 🌈🥚 Dinosaur Egg Songs and Games"
+   ],
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",

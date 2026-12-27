@@ -15,7 +15,8 @@
   },
   "madeForKids": "toujours vrai",
   "adresse": "https://raw.githubusercontent.com/hlenny2003-svg/nugget-videos/main/<fichier>",
-  "shorts_en_attente": "Du 27/12/2026 au 10/01/2027, les Shorts d'episodes sont decales : le fil des Shorts montre tres peu les petites chaines. Essai : le Short du Nouvel An du 28/12 a 21 h."
+  "shorts_en_attente": "Du 27/12/2026 au 10/01/2027, les Shorts d'episodes sont decales : le fil des Shorts montre tres peu les petites chaines. Essai : le Short du Nouvel An du 28/12 a 21 h.",
+  "musique_ia": "Quand la musique est l'element principal, declarer l'usage de l'IA a YouTube (isAiGeneratedContent = true) : fiches avec musique_ia."
  },
  "videos": [
   {
@@ -54,7 +55,8 @@
    "categorie": "Music",
    "langue": "en",
    "vignette": "nugget-berceuse-15min.jpg",
-   "publiee": "https://www.youtube.com/watch?v=eGrhWc4LUXE"
+   "publiee": "https://www.youtube.com/watch?v=eGrhWc4LUXE",
+   "musique_ia": true
   },
   {
    "id": "C1",
@@ -71,7 +73,8 @@
    "privacy": "public",
    "categorie": "Film & Animation",
    "langue": "en",
-   "vignette": "nugget-chanson-dents.jpg"
+   "vignette": "nugget-chanson-dents.jpg",
+   "musique_ia": true
   },
   {
    "id": "N1",
@@ -105,6 +108,24 @@
    "privacy": "public",
    "categorie": "Film & Animation",
    "langue": "en"
+  },
+  {
+   "id": "C2",
+   "fichier": "nugget-sleepy-little-dinosaur.mp4",
+   "type": "video",
+   "publier_le": "2026-12-28T23:00",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Mon 28 Dec 17:00",
+   "titre": "Sleepy Little Dinosaur 🦕🌙 Bedtime Lullaby Song for Kids, Nugget, No!",
+   "description": "Sleepy little dinosaur, hush your tiny, tiny roar. 🦕🌙 Nugget the baby Triceratops and Pepper the baby T. rex are fast asleep on the clouds, and Nine the cat is sleeping in the moon. Now it is your turn.\n\nA gentle bedtime lullaby song with lyrics, for babies, toddlers and little kids.\n\n♪ Lyrics\nSleepy little dinosaur, hush your tiny, tiny roar.\nSleepy little dinosaur, dream till morning's at the door.\n\nThe moon is up, the day is done, the stars are waking, one by one.\nYour little horns, your cozy bed, a gentle kiss upon your head.\n\nThe clock goes slow, the lamp goes low, and up into the clouds we go.\nWe'll float along from star to star, and say good night to where we are.\n\nThe cat is curled up by your side, the night is soft, the sky is wide.\nAnd someone warm is holding you, and he is fast asleep now, too.\n\nOriginal song and animation by Nugget, No!\nVocal: CHiAKi (DiffSinger)\n\n#lullaby #dinosaur #bedtimesong",
+   "tags": "sleepy little dinosaur, dinosaur lullaby, sleepy dinosaur, lullaby for kids, bedtime song for kids, lullaby song with lyrics, dinosaur song for kids, goodnight song for toddlers, baby sleep song, lullaby for babies to go to sleep, triceratops, dinosaur cartoon, nugget no",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Music",
+   "langue": "en",
+   "vignette": "nugget-sleepy-little-dinosaur.jpg",
+   "musique_ia": true
   },
   {
    "id": "S2",
@@ -269,7 +290,8 @@
    "categorie": "Music",
    "langue": "en",
    "vignette": "nugget-berceuse-1h.jpg",
-   "attente": "numero de telephone de la chaine a confirmer sur youtube.com/verify (videos de plus de 15 minutes)"
+   "attente": "numero de telephone de la chaine a confirmer sur youtube.com/verify (videos de plus de 15 minutes)",
+   "musique_ia": true
   }
  ]
 }

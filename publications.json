@@ -822,7 +822,11 @@
    "vignette": "nugget-minuteur-10min.jpg",
    "musique_ia": true,
    "ia_declaree": true,
-   "titre_espagnol": "Temporizador 10 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!"
+   "titre_espagnol": "Temporizador 10 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!",
+   "metricool_id": "490386030",
+   "metricool_uuid": "-3578954620789373633",
+   "envoi_prive": "2026-12-30T03:10",
+   "programme_par": "YouTube (envoyee en prive par Metricool, puis programmee dans YouTube Studio)"
   },
   {
    "id": "T2M",
@@ -844,7 +848,11 @@
    "vignette": "nugget-minuteur-2min.jpg",
    "musique_ia": true,
    "ia_declaree": true,
-   "titre_espagnol": "Temporizador 2 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!"
+   "titre_espagnol": "Temporizador 2 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!",
+   "metricool_id": "490322633",
+   "metricool_uuid": "-974761167367812620",
+   "envoi_prive": "2026-12-31T03:22",
+   "programme_par": "YouTube (envoyee en prive par Metricool, puis programmee dans YouTube Studio)"
   },
   {
    "id": "T15M",
@@ -866,7 +874,11 @@
    "vignette": "nugget-minuteur-15min.jpg",
    "musique_ia": true,
    "ia_declaree": true,
-   "titre_espagnol": "Temporizador 15 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!"
+   "titre_espagnol": "Temporizador 15 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!",
+   "metricool_id": "490427826",
+   "metricool_uuid": "-7191007478488281600",
+   "envoi_prive": "2026-12-30T03:22",
+   "programme_par": "YouTube (envoyee en prive par Metricool, puis programmee dans YouTube Studio)"
   },
   {
    "id": "T20M",
@@ -888,7 +900,11 @@
    "vignette": "nugget-minuteur-20min.jpg",
    "musique_ia": true,
    "ia_declaree": true,
-   "titre_espagnol": "Temporizador 20 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!"
+   "titre_espagnol": "Temporizador 20 minutos para niños con música 🥚🦖 Dinosaurio, Nugget, No!",
+   "metricool_id": "490427972",
+   "metricool_uuid": "-5162237881128696781",
+   "envoi_prive": "2026-12-31T03:10",
+   "programme_par": "YouTube (envoyee en prive par Metricool, puis programmee dans YouTube Studio)"
   }
  ]
 }

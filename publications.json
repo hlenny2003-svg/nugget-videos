@@ -16,11 +16,11 @@
   "madeForKids": "toujours vrai",
   "adresse": "https://raw.githubusercontent.com/hlenny2003-svg/nugget-videos/main/<fichier>",
   "shorts_en_attente": "Du 28/12/2026 au 05/02/2027 : G2, N2, G8, G6, G5, G3, S2, G4, G7, (15/01 qui rugit), G9, E1, T2, (25/01 extrait), E3, (29/01 extrait), E6.",
-  "musique_ia": "Quand la musique est l'element principal, declarer l'usage de l'IA a YouTube (isAiGeneratedContent = true) : fiches avec musique_ia.",
+  "musique_ia": "Déclarer l'usage de l'IA à YouTube pour toutes les vidéos (isAiGeneratedContent = true ; dans Studio : Modifier, Utilisation de l'IA, Oui).",
   "minutes_creuses": "Ne jamais programmer a l'heure pile : a 18 h 00 le 27/12, Metricool a depasse son quota d'envois par minute vers YouTube et la video n'est pas partie. Choisir une minute entre 07 et 23, et verifier le statut 20 minutes apres.",
   "format_principal": "Depuis le 28/12/2026, a la demande de Lenny : priorite aux videos longues. Une video de 10 a 12 minutes par semaine, en 16:9, le samedi a 14 h 09 (8 h 09 a New York), autour d'une situation du quotidien (cache-cache, partager, etre jaloux, avoir peur de l'aspirateur), avec les jeux courts en 16:9 entre les chansons. Shorts : 3 ou 4 par semaine, de 15 a 30 secondes, a 21 h 08 (15 h 08 a New York), lundi, mercredi, vendredi, et dimanche quand il y en a quatre.",
   "episodes_en_pause": "S2 est sorti de pause a la demande de Lenny, en version courte de 25 secondes, le 8 janvier a 21 h 08 (test face aux jeux). S3 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause. Depuis le 27/12 au soir, E2, E4 et E5 (oeufs orange, vert et bleu) sont aussi en BROUILLON : six Shorts presque identiques en dix jours, c est exactement ce que le reglement de monetisation de YouTube refuse (meme situation, meme fin). On garde E1, E3 et E6, dont la fin change.",
-  "quota_metricool": "Compte gratuit : 20 publications par mois civil d'envoi (Shorts et longues videos ensemble). Decembre 2026 : 11 parties, plus C2, G2, N2 et la video cache-cache = 15. Janvier 2027 : 13 a 15 Shorts et 4 videos longues, donc 19 au plus.",
+  "quota_metricool": "Compte gratuit : 20 publications publiées par mois civil. Décembre : 16 prévues (11 faites le 28 au matin). Janvier : 18 prévues, dont les vidéos longues du 9, 16, 23 et 30.",
   "playlists": {
    "a_faire_apres_chaque_publication": "Metricool ne sait pas ranger une video dans une playlist : le faire dans YouTube Studio (fiche de la video, Playlists).",
    "existantes": {
@@ -122,7 +122,9 @@
    "categorie": "Film & Animation",
    "langue": "en",
    "vignette": "nugget-nouvel-an-5min.jpg",
-   "publiee": "https://www.youtube.com/watch?v=Vrh_B-ea_6E"
+   "publiee": "https://www.youtube.com/watch?v=Vrh_B-ea_6E",
+   "musique_ia": true,
+   "ia_declaree": true
   },
   {
    "id": "N2",
@@ -140,7 +142,9 @@
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Film & Animation",
-   "langue": "en"
+   "langue": "en",
+   "musique_ia": true,
+   "ia_declaree": true
   },
   {
    "id": "C2",
@@ -179,7 +183,9 @@
    "privacy": "public",
    "categorie": "Film & Animation",
    "langue": "en",
-   "vignette": null
+   "vignette": null,
+   "musique_ia": true,
+   "ia_declaree": true
   },
   {
    "id": "S3",
@@ -244,7 +250,9 @@
    "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
    "playlists_rangees": [
     "episodes"
-   ]
+   ],
+   "musique_ia": true,
+   "ia_declaree": true
   },
   {
    "id": "S5",
@@ -289,7 +297,9 @@
    "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
    "playlists_rangees": [
     "nombres"
-   ]
+   ],
+   "musique_ia": true,
+   "ia_declaree": true
   },
   {
    "id": "S6",
@@ -327,7 +337,9 @@
    "madeForKids": true,
    "privacy": "public",
    "categorie": "Film & Animation",
-   "langue": "en"
+   "langue": "en",
+   "musique_ia": true,
+   "ia_declaree": true
   },
   {
    "id": "B2",

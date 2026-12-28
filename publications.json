@@ -20,19 +20,22 @@
   "minutes_creuses": "Ne jamais programmer a l'heure pile : a 18 h 00 le 27/12, Metricool a depasse son quota d'envois par minute vers YouTube et la video n'est pas partie. Choisir une minute entre 07 et 23, et verifier le statut 20 minutes apres.",
   "format_principal": "Depuis le 28/12/2026, a la demande de Lenny : priorite aux videos longues. Une video de 10 a 12 minutes par semaine, en 16:9, le samedi a 14 h 09 (8 h 09 a New York), autour d'une situation du quotidien (cache-cache, partager, etre jaloux, avoir peur de l'aspirateur), avec les jeux courts en 16:9 entre les chansons. Shorts : 3 ou 4 par semaine, de 15 a 30 secondes, a 21 h 08 (15 h 08 a New York), lundi, mercredi, vendredi, et dimanche quand il y en a quatre.",
   "episodes_en_pause": "S2 est sorti de pause a la demande de Lenny, en version courte de 25 secondes, le 8 janvier a 21 h 08 (test face aux jeux). S3 a S6 (episodes a histoire) sont en BROUILLON dans Metricool depuis le 27/12/2026 : ne pas les programmer tant que Lenny ne le demande pas. Fiches marquees en_pause. Depuis le 27/12 au soir, E2, E4 et E5 (oeufs orange, vert et bleu) sont aussi en BROUILLON : six Shorts presque identiques en dix jours, c est exactement ce que le reglement de monetisation de YouTube refuse (meme situation, meme fin). On garde E1, E3 et E6, dont la fin change.",
-  "quota_metricool": "Compte gratuit : 20 publications par mois (Shorts et longues videos ensemble). Decembre : 14 prevues ou parties. Janvier : 11 prevues, 9 libres.",
+  "quota_metricool": "Compte gratuit : 20 publications par mois civil d'envoi (Shorts et longues videos ensemble). Decembre 2026 : 11 parties, plus C2, G2, N2 et la video cache-cache = 15. Janvier 2027 : 13 a 15 Shorts et 4 videos longues, donc 19 au plus.",
   "playlists": {
    "a_faire_apres_chaque_publication": "Metricool ne sait pas ranger une video dans une playlist : le faire dans YouTube Studio (fiche de la video, Playlists).",
    "existantes": {
     "nombres": "PLLEaOp0RoEPk",
     "berceuses": "PLUQgudiD2pDE",
-    "episodes": "PLUUWxd74VqAg"
+    "episodes": "PLUUWxd74VqAg",
+    "couleurs": "PLD13ZCOxBSnI",
+    "chansons": "PLEpeERAwxBds"
    },
-   "a_creer": "couleurs, des que K1 est en ligne (28/12 a 14 h 09)"
+   "a_creer": "aucune"
   },
   "titres": "Depuis le 27/12/2026 : la recherche reelle (vidIQ) d abord ou juste apres l accroche. Expressions : numbers for kids, learn colors for kids / for toddlers, colors for kids, shapes for kids, freeze dance for kids, dinosaur cartoon for kids, new year countdown. Jamais une promesse que la video ne tient pas.",
-  "langue_video": "Regler Langue de la video = Anglais (Etats-Unis) dans YouTube Studio. Valeur par defaut reglee le 27/12/2026 ; verifier sur K1 que Metricool la reprend.",
-  "variete": "Reglement YouTube (contenu repetitif, juillet 2026) : chaque nouveau jeu change de decor ET d action, et sa fin surprend. Pas deux videos du meme moule la meme semaine."
+  "langue_video": "Metricool ne reprend PAS la langue par defaut de la chaine : regler Langue de la video = Anglais (Etats-Unis) a la main dans YouTube Studio pour chaque video (possible en groupe : Contenus, cocher, Modifier, Langue de la video). Fait le 28/12/2026 pour les 9 videos longues.",
+  "variete": "Reglement YouTube (contenu repetitif, juillet 2026) : chaque nouveau jeu change de decor ET d action, et sa fin surprend. Pas deux videos du meme moule la meme semaine.",
+  "videos_longues_programmees_dans_youtube": "Depuis le 28/12/2026 : les videos longues sont envoyees en PRIVE par Metricool (elles comptent dans le quota du mois d'envoi), puis la date, la langue et les playlists sont reglees dans YouTube Studio, et c'est YouTube qui les publie. Ne JAMAIS les reprogrammer dans Metricool. Studio affiche l'heure UTC dans le navigateur cloud : 13:00 UTC = 14 h a Paris."
  },
  "videos": [
   {
@@ -80,9 +83,9 @@
    "id": "C1",
    "fichier": "nugget-chanson-dents-2.mp4",
    "type": "video",
-   "publier_le": "2026-12-29T14:09",
+   "publier_le": "2026-12-29T14:15",
    "fuseau": "Europe/Paris",
-   "a_new_york": "Tue 29 Dec 08:09",
+   "a_new_york": "Tue 29 Dec 08:15",
    "titre": "Toothbrush Song for Kids 🪥🦖 2 Minute Timer, Nugget, No!",
    "description": "Brush your teeth for two minutes with Nugget the baby Triceratops, Pepper the baby T. rex, Kevin and Nine the cat. 🪥🦖 The map shows kids where to brush, and the timer tells them when to stop.\n\n0:00 Top left\n0:38 Top right\n1:08 Bottom left\n1:38 Bottom right\n2:02 Rinse and spit\n\nA toothbrushing song for kids, morning and night. Nugget, No! is a funny dinosaur cartoon for kids, with new videos every week.\n\n🌙 Bedtime music, for after brushing: https://www.youtube.com/playlist?list=PLUQgudiD2pDE\n🔢 Dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n\n#toothbrushingsong #brushyourteeth #nuggetno",
    "tags": "2 minute toothbrush song, tooth brushing song, brush your teeth song, toothbrush timer for kids, nugget no, baby dinosaur, dinosaur cartoon, cartoon for kids, funny dinosaur, dinosaurs for kids, kids animation, preschool cartoon, triceratops",
@@ -92,7 +95,13 @@
    "categorie": "Film & Animation",
    "langue": "en",
    "vignette": "nugget-chanson-dents.jpg",
-   "musique_ia": true
+   "musique_ia": true,
+   "youtube_id": "_Ck95UYILdc",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "chansons"
+   ]
   },
   {
    "id": "N1",
@@ -215,9 +224,9 @@
    "id": "L1",
    "fichier": "nugget-long01-2.mp4",
    "type": "video",
-   "publier_le": "2027-01-02T14:08",
+   "publier_le": "2027-01-06T14:30",
    "fuseau": "Europe/Paris",
-   "a_new_york": "Sat 2 Jan 08:08",
+   "a_new_york": "Wed 6 Jan 08:30",
    "titre": "Dinosaur Cartoon for Kids 🥚🦖 Two Eggs, One Kevin, Nugget, No!",
    "description": "A funny dinosaur cartoon for kids, 6 minutes long. 🥚🦖 Kevin wanted an omelet. He got two baby dinosaurs, and a 2-minute toothbrushing song to brush along with.\n\nNugget is a baby Triceratops who calls Kevin Mama. Pepper is a baby T. rex the size of a kitten. Nine the cat has three house rules. Good luck, Nine.\n\n0:00 Kevin wants an omelet\n0:57 A bed for Nugget\n1:20 Pepper hatches\n2:12 Nine's house rules\n2:42 Who brushes 800 teeth?\n3:32 2-minute toothbrushing song\n5:47 See you Saturday\n\nNew Shorts every week. Longer cartoons and songs on weekend mornings.\n\n🦖 All the episodes: https://www.youtube.com/playlist?list=PLUUWxd74VqAg\n🔢 Dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n\n#dinosaur #cartoonforkids #nuggetno",
    "tags": "dinosaur cartoon for kids, dinosaur cartoon full episode, full episode, saturday morning cartoon, dinosaur stories for kids, dinosaurs for kids, cartoon for kids, funny dinosaur, baby dinosaur, triceratops, baby t rex, kids animation, preschool cartoon, brush your teeth song, nugget no",
@@ -228,7 +237,13 @@
    "privacy": "public",
    "categorie": "Film & Animation",
    "langue": "en",
-   "vignette": "nugget-long01.jpg"
+   "vignette": "nugget-long01.jpg",
+   "youtube_id": "0pLAqXsg3sw",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "episodes"
+   ]
   },
   {
    "id": "S5",
@@ -254,9 +269,9 @@
    "id": "T1",
    "fichier": "nugget-minuteur-5min.mp4",
    "type": "video",
-   "publier_le": "2027-01-05T15:07",
+   "publier_le": "2027-01-05T15:00",
    "fuseau": "Europe/Paris",
-   "a_new_york": "Tue 5 Jan 09:07",
+   "a_new_york": "Tue 5 Jan 09:00",
    "titre": "5 Minute Timer for Kids 🥚🦖 What's in the Dinosaur Egg? Nugget, No!",
    "description": "Can you finish before the egg hatches? 🥚 A five minute dinosaur timer with music for clean up time, getting dressed, brushing teeth or the classroom.\n\nEvery minute, the egg cracks a little more. Count the last ten seconds out loud and see who comes out. True fact: chickens are dinosaurs! 🐥\n\n🔢 More dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n🦖 Funny dinosaur cartoon: https://www.youtube.com/playlist?list=PLUUWxd74VqAg\n\n#5minutetimer #cleanup #dinosaur",
    "tags": "5 minute timer for kids, dinosaur timer 5 minutes, 5 minute dinosaur timer, clean up timer 5 minutes, clean up timer for kids, classroom timer, 5 minute timer with music, countdown timer for kids, egg timer, dinosaur egg, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
@@ -267,7 +282,13 @@
    "privacy": "public",
    "categorie": "Film & Animation",
    "langue": "en",
-   "vignette": "nugget-minuteur-5min.jpg"
+   "vignette": "nugget-minuteur-5min.jpg",
+   "youtube_id": "PZqJAUxrPqA",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "nombres"
+   ]
   },
   {
    "id": "S6",
@@ -311,9 +332,9 @@
    "id": "B2",
    "fichier": "nugget-berceuse-1h-2.mp4",
    "type": "video",
-   "publier_le": "2027-01-09T14:08",
+   "publier_le": "2027-01-10T23:00",
    "fuseau": "Europe/Paris",
-   "a_new_york": "Sat 9 Jan 08:08",
+   "a_new_york": "Sun 10 Jan 17:00",
    "titre": "Dinosaur Lullaby for Babies to Go to Sleep 🦕🌙 1 Hour, Nugget, No!",
    "description": "Two baby dinosaurs are fast asleep. Now it is your turn. 🦕🌙\n\nNine the cat says good night, then one hour of soft lullaby music plays while the screen slowly gets darker. For babies, toddlers and little kids who love dinosaurs.\n\nOriginal music and animation by Nugget, No!\n\n🌙 More dinosaur lullabies: https://www.youtube.com/playlist?list=PLUQgudiD2pDE\n\n#dinosaurlullaby #lullaby #babysleep",
    "tags": "dinosaur lullaby, dinosaur lullaby for babies to go to sleep, dinosaur lullaby 1 hour, 1 hour lullaby, lullaby for babies, baby sleep music, dinosaur bedtime music, sleeping dinosaurs, bedtime music for kids, toddler sleep music, dinosaur music for kids, nugget no, baby dinosaur, dinosaur cartoon, dinosaurs for kids",
@@ -325,14 +346,20 @@
    "categorie": "Music",
    "langue": "en",
    "vignette": "nugget-berceuse-1h.jpg",
-   "musique_ia": true
+   "musique_ia": true,
+   "youtube_id": "w6Ho3-6v0XI",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "berceuses"
+   ]
   },
   {
    "id": "K1",
    "fichier": "nugget-learn-colors-dinosaur-eggs.mp4",
    "type": "video",
-   "publier_le": "2026-12-28T14:09",
-   "a_new_york": "Mon 28 Dec 08:09",
+   "publier_le": "2026-12-28T14:00",
+   "a_new_york": "Mon 28 Dec 08:00",
    "titre": "Learn Colors for Toddlers 🥚🌈 Dinosaur Eggs Rainbow Song, Nugget, No!",
    "description": "Learn colors with six dinosaur eggs! 🥚🌈 Knock, knock, knock, who is hiding inside? Six baby friends hatch one by one, and each new friend paints one stripe of the rainbow: red, orange, yellow, green, blue and purple.\n\nA calm color song for babies, toddlers and preschoolers. One egg, one color, one friend at a time, on a soft dark background. Then play \"Find the color\" with us!\n\n0:00 Hello! The red egg\n0:37 The orange egg\n1:06 The yellow egg\n1:36 The green egg\n2:05 The blue egg\n2:34 The purple egg\n3:04 Rainbow dance\n3:30 Find the color! Game\n4:24 Bye-bye, and one more egg\n\nOriginal song and animation by Nugget, No! New videos every week.\n\n🔢 More dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n🦖 Funny dinosaur cartoon: https://www.youtube.com/playlist?list=PLUUWxd74VqAg\n\n#learncolors #dinosaureggs #colorsong",
    "tags": "learn colors for toddlers, learn colors for kids, learn colors, colors for kids, colors song, color song for kids, dinosaur eggs, surprise eggs, dinosaur egg hatching, rainbow song for kids, toddler learning video, calm video for toddlers, baby sensory video, preschool learning, dinosaurs for kids, baby dinosaur, nugget no",
@@ -345,7 +372,14 @@
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
-   "musique_ia": true
+   "musique_ia": true,
+   "youtube_id": "2ysOBqVzVLc",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "couleurs",
+    "chansons"
+   ]
   },
   {
    "id": "E1",
@@ -636,8 +670,8 @@
    "id": "V1",
    "fichier": "nugget-learn-colors-10min.mp4",
    "type": "video",
-   "publier_le": "2027-01-10T14:09",
-   "a_new_york": "Sun 10 Jan 08:09",
+   "publier_le": "2027-01-20T14:15",
+   "a_new_york": "Wed 20 Jan 08:15",
    "titre": "Learn Colors for Kids 🌈🥚 Dinosaur Eggs + Funny Dinosaur Cartoon | 10 Minutes, Nugget, No!",
    "description": "Learn colors for kids: six dinosaur eggs, six colors, one big rainbow! 🌈🥚 Sing along, find the colors, then meet Kevin, who only wanted an omelet. Ten minutes of songs and funny dinosaurs for toddlers and preschoolers.\n\n0:00 Learn colors with dinosaur eggs\n3:30 Find the color! Game\n4:37 Cartoon: Kevin wants an omelet\n5:57 Pepper the baby T. rex hatches\n6:49 Nine's house rules\n8:09 2-minute toothbrushing song\n\nOriginal songs and animation by Nugget, No! New videos every week.\n\n🦖 Funny dinosaur cartoon: https://www.youtube.com/playlist?list=PLUUWxd74VqAg\n🔢 Dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n\n#learncolors #dinosaur #cartoonforkids",
    "tags": "learn colors for kids, learn colors, learn colors for toddlers, colors for kids, color song for kids, dinosaur eggs, surprise eggs, dinosaur cartoon for kids, cartoon for kids, dinosaurs for kids, toothbrush song, toddler learning video, preschool learning, baby dinosaur, nugget no",
@@ -650,15 +684,22 @@
    "madeForKids": true,
    "privacy": "public",
    "langue": "en",
-   "musique_ia": true
+   "musique_ia": true,
+   "youtube_id": "aXN3aW2krIY",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "couleurs",
+    "chansons"
+   ]
   },
   {
    "id": "C3",
    "fichier": "nugget-snow-song.mp4",
    "type": "video",
-   "publier_le": "2027-01-01T14:09",
+   "publier_le": "2027-01-01T14:00",
    "fuseau": "Europe/Paris",
-   "a_new_york": "Fri 1 Jan 08:09",
+   "a_new_york": "Fri 1 Jan 08:00",
    "titre": "Snow Song for Kids ❄️🦖 Who Is the Snowman? Winter Song with Baby Dinosaurs, Nugget, No!",
    "description": "Snow, snow, snow, snow, falling on my nose! ❄️ Sing this snow song with Nugget the baby Triceratops, Pepper the baby T. rex and Slushie. Roll the snowballs, dress the snowman, turn around, get down low and jump. But wait... did the snowman just blink? ⛄🦖\n\n0:00 Snow song\n0:21 Roll the snow\n0:55 Dress the snowman\n1:17 Did he blink?\n1:42 Warm cocoa\n\nAn easy winter song for toddlers and preschool kids, with words on the screen and moves to copy. Nugget, No! is a funny dinosaur cartoon for kids, with new videos every week.\n\n🦖 More dinosaur cartoons: https://www.youtube.com/playlist?list=PLUUWxd74VqAg\n🔢 Dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n🌙 Bedtime music: https://www.youtube.com/playlist?list=PLUQgudiD2pDE\n\nLyrics\nSnow, snow, snow, snow, falling on my nose!\nSnow, snow, snow, snow, falling on my toes!\nTurn around and get down low,\nSnow day! Snow day! Here we go!\n\n#snowsong #wintersong #nuggetno",
    "tags": "snow song, snow song for kids, winter song for kids, winter song, snowman song, snowman song for kids, snowflake song, snow day song, songs about snow, winter songs for preschoolers, dinosaur song for kids, baby dinosaur, dinosaur cartoon, nugget no",
@@ -668,6 +709,70 @@
    "categorie": "Music",
    "langue": "en",
    "vignette": "nugget-snow-song.jpg",
+   "musique_ia": true,
+   "youtube_id": "xwros3jUqHk",
+   "programme_par": "YouTube (deja mise en ligne en prive, YouTube la publie lui-meme)",
+   "langue_youtube": "Anglais (Etats-Unis), reglee le 28/12/2026",
+   "playlists_rangees": [
+    "chansons"
+   ]
+  },
+  {
+   "id": "H1",
+   "fichier": "nugget-hide-and-seek.mp4",
+   "type": "video",
+   "publier_le": "2027-01-02T14:00",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Sat 2 Jan 08:00",
+   "titre": "Hide and Seek for Kids 🙈🦖 Where Are the Baby Dinosaurs? Cartoon, Songs & Games, Nugget, No!",
+   "description": "Where are the baby dinosaurs? 🙈🦖 Nugget, Pepper, Slushie and Kevin play hide and seek at home. Count to ten, look behind the curtain, and find them before Kevin does!\n\nOne funny story, two songs and four games for toddlers and preschool kids.\n\n0:00 You can't see me!\n0:19 Count to ten\n1:26 Where is Pepper?\n2:47 Freeze dance\n3:02 Kevin hides\n3:28 Where do you hide a dinosaur?\n4:19 Where is Slushie?\n4:45 Snow Song\n6:40 Toothbrush Song\n8:55 Lights out\n9:26 Will you always find me?\n\n🔢 More dinosaur games: https://www.youtube.com/playlist?list=PLLEaOp0RoEPk\n🎵 More dinosaur songs: https://www.youtube.com/playlist?list=PLEpeERAwxBds\n🦖 Funny dinosaur cartoon: https://www.youtube.com/playlist?list=PLUUWxd74VqAg\n\nOriginal story, songs and animation by Nugget, No! A new long video every Saturday.\n\n#hideandseek #dinosaur #cartoonforkids",
+   "tags": "hide and seek for kids, hide and seek, hide and seek game, hide and seek song, peekaboo for toddlers, dinosaur cartoon for kids, kids stories, songs for kids, count to 10, freeze dance for kids, snow song for kids, toothbrush song, dinosaurs for kids, baby dinosaur, preschool cartoon, learning videos for toddlers, nugget no",
+   "playlists": [
+    "Dinosaur Cartoon for Kids 🥚🦖 Nugget, No! Season 1",
+    "Dinosaur Songs for Kids 🎵🦖 Toothbrush Song, Snow Song & More"
+   ],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Film & Animation",
+   "langue": "en",
+   "vignette": "nugget-hide-and-seek.jpg",
+   "musique_ia": true
+  },
+  {
+   "id": "B3",
+   "fichier": "nugget-berceuse-3h.mp4",
+   "type": "video",
+   "publier_le": "2027-01-17T23:00",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Sun 17 Jan 17:00",
+   "titre": "Baby Sleep Music 🌙🦕 3 Hours Dinosaur Lullaby, Black Screen, Nugget, No!",
+   "description": "Three hours of soft baby sleep music, with a screen that turns black. 🌙🦕\n\nNugget the baby Triceratops and Nine the cat are already asleep. The picture slowly gets darker, and after 20 minutes the screen is completely black: the bedroom stays dark while the music plays on.\n\nSix original lullabies on harp, music box and piano, slower and softer as the night goes on. For babies, toddlers, nap time and bedtime. Keep the volume low and the screen away from the crib.\n\n🌙 More dinosaur lullabies: https://www.youtube.com/playlist?list=PLUQgudiD2pDE\n\nOriginal music and animation by Nugget, No!\n\n#babysleepmusic #lullaby #blackscreen",
+   "tags": "baby sleep music, lullaby for babies, lullaby for babies to go to sleep, black screen, black screen lullaby, baby sleep music black screen, 3 hours lullaby, baby lullaby, sleep music for babies, bedtime music for kids, dinosaur lullaby, toddler sleep music, nap time music, music box lullaby, nugget no",
+   "playlists": [
+    "Lullabies for Babies 🌙🦕 Dinosaur Bedtime Music"
+   ],
+   "madeForKids": true,
+   "privacy": "public",
+   "categorie": "Music",
+   "langue": "en",
+   "vignette": "nugget-berceuse-3h.jpg",
+   "musique_ia": true
+  },
+  {
+   "id": "G10",
+   "fichier": "nugget-game-who-is-roaring.mp4",
+   "type": "short",
+   "publier_le": "2027-01-15T21:08",
+   "fuseau": "Europe/Paris",
+   "a_new_york": "Fri 15 Jan 15:08",
+   "titre": "Who's Roaring? 🦖🔊 Dinosaur Sounds Guessing Game for Kids",
+   "description": "A HUGE shadow. A HUGE roar. 🦖🔊 Who is it? Guess before the light comes on!\n\nMore dino games for toddlers on our channel.\n\n#dinosaur #guessinggame #nuggetno",
+   "tags": "dinosaur sounds, dinosaur sounds for kids, dinosaur roar, guessing game for kids, guess the dinosaur, who is it game, t rex roar, baby dinosaur, dinosaurs for kids, toddler learning video, nugget no",
+   "categorie": "Education",
+   "playlists": [],
+   "madeForKids": true,
+   "privacy": "public",
+   "langue": "en",
    "musique_ia": true
   }
  ]

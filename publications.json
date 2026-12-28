@@ -35,7 +35,8 @@
   "titres": "Depuis le 27/12/2026 : la recherche reelle (vidIQ) d abord ou juste apres l accroche. Expressions : numbers for kids, learn colors for kids / for toddlers, colors for kids, shapes for kids, freeze dance for kids, dinosaur cartoon for kids, new year countdown. Jamais une promesse que la video ne tient pas.",
   "langue_video": "Metricool ne reprend PAS la langue par defaut de la chaine : regler Langue de la video = Anglais (Etats-Unis) a la main dans YouTube Studio pour chaque video (possible en groupe : Contenus, cocher, Modifier, Langue de la video). Fait le 28/12/2026 pour les 9 videos longues.",
   "variete": "Reglement YouTube (contenu repetitif, juillet 2026) : chaque nouveau jeu change de decor ET d action, et sa fin surprend. Pas deux videos du meme moule la meme semaine.",
-  "videos_longues_programmees_dans_youtube": "Depuis le 28/12/2026 : les videos longues sont envoyees en PRIVE par Metricool (elles comptent dans le quota du mois d'envoi), puis la date, la langue et les playlists sont reglees dans YouTube Studio, et c'est YouTube qui les publie. Ne JAMAIS les reprogrammer dans Metricool. Studio affiche l'heure UTC dans le navigateur cloud : 13:00 UTC = 14 h a Paris."
+  "videos_longues_programmees_dans_youtube": "Depuis le 28/12/2026 : les videos longues sont envoyees en PRIVE par Metricool (elles comptent dans le quota du mois d'envoi), puis la date, la langue et les playlists sont reglees dans YouTube Studio, et c'est YouTube qui les publie. Ne JAMAIS les reprogrammer dans Metricool. Studio affiche l'heure UTC dans le navigateur cloud : 13:00 UTC = 14 h a Paris.",
+  "limite_24h_metricool": "Compte gratuit : 10 envois YouTube par 24 h glissantes (essais ratés compris), en plus des 20 publications par mois. Compter les 24 dernières heures avant d'envoyer plusieurs vidéos."
  },
  "videos": [
   {
@@ -520,10 +521,10 @@
   },
   {
    "id": "G2",
-   "fichier": "nugget-game-where-is-nugget.mp4",
+   "fichier": "nugget-game-where-is-nugget-2.mp4",
    "type": "short",
-   "publier_le": "2026-12-28T21:08",
-   "a_new_york": "Mon 28 Dec 15:08",
+   "publier_le": "2026-12-28T21:24",
+   "a_new_york": "Mon 28 Dec 15:24",
    "titre": "Where's the Baby Dinosaur? 👀🥚 Guessing Game for Kids",
    "description": "Nugget is hiding in an egg. 👀 Watch it move... watch it move... now, where is he? Point to the egg before it opens!\n\nMore dino games for toddlers on our channel.\n\n#hideandseek #dinosaur #nuggetno",
    "tags": "guessing game for kids, guessing game for toddlers, hide and seek for kids, peekaboo, find the dinosaur, dinosaur egg, baby dinosaur, memory game for kids, dinosaurs for kids, toddler learning video, nugget no",
@@ -594,7 +595,7 @@
   },
   {
    "id": "G6",
-   "fichier": "nugget-game-five-cookies.mp4",
+   "fichier": "nugget-game-five-cookies-2.mp4",
    "type": "short",
    "publier_le": "2027-01-03T21:08",
    "a_new_york": "Sun 3 Jan 15:08",
@@ -736,7 +737,8 @@
    "categorie": "Film & Animation",
    "langue": "en",
    "vignette": "nugget-hide-and-seek.jpg",
-   "musique_ia": true
+   "musique_ia": true,
+   "envoi_prive": "2026-12-29T03:24"
   },
   {
    "id": "B3",
@@ -756,7 +758,8 @@
    "categorie": "Music",
    "langue": "en",
    "vignette": "nugget-berceuse-3h.jpg",
-   "musique_ia": true
+   "musique_ia": true,
+   "envoi_prive": "2026-12-29T03:12"
   },
   {
    "id": "G10",
